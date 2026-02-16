@@ -1,21 +1,21 @@
 // Top-level build file
-buildscript {{
-    repositories {{
+buildscript {
+    repositories {
         google()
         mavenCentral()
-    }}
-    dependencies {{
+    }
+    dependencies {
         classpath 'com.android.tools.build:gradle:8.2.1'
-    }}
-}}
+    }
+}
 
-allprojects {{
-    repositories {{
+allprojects {
+    repositories {
         google()
         mavenCentral()
-    }}
-}}
+    }
+}
 
-task clean(type: Delete) {{
+task clean(type: Delete) {
     delete rootProject.buildDir
-}}
+}
